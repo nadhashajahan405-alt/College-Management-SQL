@@ -1,7 +1,17 @@
 # College Management System – SQL Part Project
 
-A MySQL database project to manage students, departments, courses and enrollments.
+A MySQL database project is to manage students, departments, courses and enrollments.
 Built in MySQL Workbench.
+
+## Introduction
+
+The College Management System is a MySQL database project designed to manage
+the academic data of a college in a structured and efficient way.
+It stores information about departments, students, courses, and enrollments,
+and shows how they are connected to each other using Primary Keys and Foreign Keys.
+This project covers the complete basics of SQL – creating a database, creating
+tables, inserting data, updating and deleting records, modifying table structure,
+joining tables, and analysing data using aggregate functions and subqueries.
 
 Database:`College_Management`
 
